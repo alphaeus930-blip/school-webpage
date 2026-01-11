@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victory Standard School | Best School in Ningo Prampram District</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #050f1a, #0c2d48, #145374);
+      color: #ffffff;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* NAVIGATION */
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      padding: 18px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(10px);
+    }
+
+    nav h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.8rem;
+      color: #ffd700;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li {
+      cursor: pointer;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li:hover { color: #ffd700; }
+
+    /* HERO SECTION */
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 140px 20px 60px;
+      background: radial-gradient(circle at top, rgba(255, 215, 0, 0.18), transparent 65%);
+    }
+
+    header h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 4rem;
+      color: #ffd700;
+      margin-bottom: 25px;
+    }
+
+    header p {
+      max-width: 900px;
+      font-size: 1.25rem;
+      opacity: 0.95;
+      margin: auto;
+    }
+
+    .hero-btn {
+      margin-top: 45px;
+      padding: 15px 40px;
+      border-radius: 40px;
+      border: none;
+      font-size: 1rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #ffd700, #ffb300);
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .hero-btn:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 100px 25px;
+      max-width: 1250px;
+      margin: auto;
+    }
+
+    .title {
+      text-align: center;
+      font-family: 'Cinzel', serif;
+      font-size: 2.8rem;
+      color: #ffd700;
+      margin-bottom: 60px;
+    }
+
+    /* CARDS */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 35px;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 40px 30px;
+      border-radius: 22px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.4s ease;
+    }
+
+    .box::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,215,0,0.25), transparent);
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    .box:hover::after { opacity: 1; }
+
+    .box:hover { transform: translateY(-14px); }
+
+    .box h3 {
+      color: #00f0ff;
+      margin-bottom: 15px;
+      font-size: 1.35rem;
+    }
+
+    /* ACHIEVEMENTS */
+    .achievements {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 35px;
+      text-align: center;
+    }
+
+    .achievement {
+      background: linear-gradient(135deg, #ffd700, #ffae00);
+      color: #000;
+      padding: 50px 25px;
+      border-radius: 25px;
+    }
+
+    .achievement h4 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #000;
+      padding: 35px 20px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    footer span { color: #ffd700; font-weight: 600; }
+
+    @media(max-width: 600px) {
+      header h2 { font-size: 2.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <h1>Victory Standard School</h1>
+    <ul>
+      <li>Home</li>
+      <li>Academics</li>
+      <li>Activities</li>
+      <li>Admissions</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header>
+    <div>
+      <h2>Victory Standard School</h2>
+      <p>
+        The leading school in the Ningo Prampram District — celebrated for
+        outstanding BECE results, disciplined learning, affordable fees, and
+        all-round student development.
+      </p>
+      <button class="hero-btn">Enroll Your Child Today</button>
+    </div>
+  </header>
+
+  <!-- WHY US -->
+  <section>
+    <h2 class="title">Why We Are the Best</h2>
+    <div class="grid">
+      <div class="box">
+        <h3>Excellent BECE Results</h3>
+        <p>Consistently high BECE performance making us the top choice in the Ningo Prampram District.</p>
+      </div>
+      <div class="box">
+        <h3>UCMAS Program</h3>
+        <p>Advanced mental arithmetic training that boosts concentration, speed, and confidence.</p>
+      </div>
+      <div class="box">
+        <h3>Extra-Curricular Activities</h3>
+        <p>Clubs, leadership training, creative arts, and cultural activities for total development.</p>
+      </div>
+      <div class="box">
+        <h3>Educational Trips</h3>
+        <p>Learning beyond the classroom through excursions and real-world exposure.</p>
+      </div>
+      <div class="box">
+        <h3>Sports Excellence</h3>
+        <p>Strong sporting programs that build teamwork, discipline, and physical fitness.</p>
+      </div>
+      <div class="box">
+        <h3>Debate & Public Speaking</h3>
+        <p>Developing confident communicators and future leaders.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section>
+    <h2 class="title">Our Record of Excellence</h2>
+    <div class="achievements">
+      <div class="achievement">
+        <h4>95%+</h4>
+        <p>BECE Pass Rate</p>
+      </div>
+      <div class="achievement">
+        <h4>100+</h4>
+        <p>Awards Won</p>
+      </div>
+      <div class="achievement">
+        <h4>1000+</h4>
+        <p>Successful Graduates</p>
+      </div>
+      <div class="achievement">
+        <h4>Low Fees</h4>
+        <p>Affordable Education</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 <span>Victory Standard School</span> | Ningo Prampram District</p>
+  </footer>
+
+</body>
+</html>
